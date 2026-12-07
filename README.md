@@ -39,6 +39,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0152-maximum-product-subarray](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0189-rotate-array](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
@@ -89,6 +90,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0036-valid-sudoku](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0036-valid-sudoku) |
 | [0141-linked-list-cycle](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0146-lru-cache) |
+| [0217-contains-duplicate](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Linked List
@@ -234,4 +236,8 @@ This repository contains my LeetCode solutions, synchronized automatically using
 |  |
 | ------- |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
