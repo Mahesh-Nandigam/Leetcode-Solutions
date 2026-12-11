@@ -92,6 +92,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0146-lru-cache](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0496-next-greater-element-i) |
+| [0652-find-duplicate-subtrees](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0652-find-duplicate-subtrees) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/4038-count-integers-appearing-in-a-single-block) |
 ## Linked List
 |  |
@@ -186,6 +187,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0226-invert-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0652-find-duplicate-subtrees) |
 | [0965-univalued-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0965-univalued-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Breadth-First Search
@@ -206,6 +208,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0226-invert-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0652-find-duplicate-subtrees) |
 | [0965-univalued-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0965-univalued-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Depth-First Search
@@ -218,6 +221,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0226-invert-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0572-subtree-of-another-tree) |
+| [0652-find-duplicate-subtrees](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0652-find-duplicate-subtrees) |
 | [0965-univalued-binary-tree](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0965-univalued-binary-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Prefix Sum
