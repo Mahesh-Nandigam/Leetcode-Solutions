@@ -24,6 +24,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0071-simplify-path](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0071-simplify-path) |
 | [0344-reverse-string](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0344-reverse-string) |
 | [0394-decode-string](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0394-decode-string) |
+| [3894-traffic-signal-color](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [4026-maximum-gap-between-stations](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/4026-maximum-gap-between-stations) |
 ## Array
 |  |
@@ -113,6 +114,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3894-traffic-signal-color](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [4039-sum-of-decoded-numbers](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/4039-sum-of-decoded-numbers) |
 ## Range Minimum/Maximum Query
 |  |
@@ -136,6 +138,7 @@ This repository contains my LeetCode solutions, synchronized automatically using
 | [0189-rotate-array](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0400-nth-digit](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/0400-nth-digit) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3894-traffic-signal-color](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [4022-k-th-digit-in-infinite-string](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/4022-k-th-digit-in-infinite-string) |
 | [4039-sum-of-decoded-numbers](https://github.com/Mahesh-Nandigam/Leetcode-Solutions/tree/master/4039-sum-of-decoded-numbers) |
 ## Number Theory
